@@ -18,6 +18,15 @@ export default defineConfig({
         '@': resolve(__dirname, 'src')
       }
     },
-    plugins: [vue()]
+    plugins: [vue()],
+    build: {
+      rollupOptions: {
+        input: {
+          index: resolve(__dirname, 'src/renderer/index.html'),
+          setting: resolve(__dirname, 'src/renderer/index.setting.html'),
+          ui: resolve(__dirname, 'src/renderer/index.ui.html')
+        }
+      }
+    }
   }
 })

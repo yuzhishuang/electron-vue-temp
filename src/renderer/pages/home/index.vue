@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { onMounted } from 'vue'
 import { storeToRefs } from 'pinia'
-import Versions from './components/Versions.vue'
-import Ui from './components/ui/Ui.vue'
+import Versions from '../../components/Versions.vue'
+import Ui from '../../components/ui/Ui.vue'
 import { dataCommonStore, uiCommonStore } from '@/common/pinia/index'
 
 const ipcHandle = (): void => window.electron.ipcRenderer.send('ping')
@@ -27,7 +27,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <img alt="logo" class="logo" src="./assets/electron.svg" />
+  <img alt="logo" class="logo" src="../../assets/image/electron.svg" />
   <div class="creator">Powered by electron-vite</div>
   <div class="text">{{ test }}</div>
   <p class="tip">Please try pressing <code>F12</code> to open the devTool</p>
