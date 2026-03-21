@@ -1,3 +1,5 @@
 import { useDataStore } from './module/data'
 
-export const dataStore = useDataStore()
+import { pinia } from '@/common/pinia/pinia'
+
+export const dataStore = useDataStore(pinia)
